@@ -8,6 +8,10 @@ A prototype for visualizing project architecture in the visual language of node-
 (specifically [Upload Labs](https://store.steampowered.com/app/3606890/Upload_Labs/)): dark canvas,
 rectangular module-nodes with progress bars, neon connections, animated flow particles running along the wires.
 
+## Preview
+
+![Glyph screenshot showing the YAML editor and Vue architecture graph](docs/glyph-preview.jpg)
+
 ## What's inside
 
 - **YAML DSL** on the left, **live graph** on the right
